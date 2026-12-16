@@ -460,6 +460,7 @@ SSH工具
 虚拟化软件
 
 *   Ganeti：在KVM和Xen上构建的集群虚拟服务器管理软件。[官网](https://code.google.com/p/ganeti/)
+*   Gold VM Manager：Apple Silicon 上的开源 Tart 虚拟机管理 GUI，为 AI 编程智能体提供隔离 Linux 沙盒，一键模板、拖拽传文件。[官网](https://goldvmmanager.com)
 *   KVM：Linux内核虚拟化架构。[官网](http://www.linux-kvm.org/)
 *   oVirt：管理虚拟机，存储和虚拟网络。[官网](http://www.ovirt.org/)
 *   Packer：从单个源配置为多个平台创建相同的机器镜像。[官网](http://www.packer.io/)
